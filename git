@@ -1,7 +1,2 @@
-On branch master
-Changes not staged for commit:
-  (use "git add <file>..." to update what will be committed)
-  (use "git restore <file>..." to discard changes in working directory)
-	modified:   git
-
-no changes added to commit (use "git add" and/or "git commit -a")
+[master d655c19] Git Commants PracticeII
+ 2 files changed, 7 insertions(+), 5 deletions(-)
