@@ -6,3 +6,6 @@ i want to commit multiple times
 -------------------------------------
 this update for create a new branch 
 "check the file"
+--------------------------------------
+
+this for check to push in GitHub using another branch 
